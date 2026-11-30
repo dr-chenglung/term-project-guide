@@ -15,7 +15,7 @@ In the audio notebooks the computer learned to **listen** (speech recognition, A
 - **One email, three links.** At the start, the teacher emails you all three links of the final project. Keep this email:
   1. the **hand-in form**;
   2. a **read-only list of all projects**: every classmate's title, description, AI techniques, GitHub link and video link. You can open it at any time; it is updated a moment after each hand-in or edit. Its first row is an **example** from the teacher;
-  3. the **review form**. It opens by itself at the hand-in deadline. Before that, the link only says that the form does not accept responses: this is normal. When it opens, you get one more email, with the same link.
+  3. the **review form**, which you use after the hand-in deadline (part 6).
 
 There is **no sample code** for the final project. You do not need it: the lecture notebooks of this course already show every step you need, and part 3 tells you which one to start from.
 
@@ -211,7 +211,7 @@ Your final project grade has two parts:
 | **Your project** | 90 | the average of the scores from your classmates and from yourself (below), × 0.9 |
 | **Your reviews** | 10 | you review **every** classmate's project with the review form. **If we do not receive your review form, you get 0 of these 10 points.** |
 
-At the hand-in deadline, **the review Google Form** (the third link in the first email) opens by itself, and an email tells the whole class. Everyone fills in this same form once, and may edit the answer until the review deadline (see the course schedule). The form **closes by itself at the review deadline; late reviews are not accepted.** It has one page per project, with the student's name, the project title, and its GitHub and video links. On each page, read the README, watch the video, and score two criteria in a small table: **click one button, 1 to 5 stars, in each row**. The two criteria count equally:
+At the hand-in deadline, **the review form is emailed to you**. Score every project with it, your own too, by the review deadline (see the course schedule); **late reviews are not accepted**. Each project gets 1 to 5 stars for two criteria, which count equally:
 
 | Criterion (each counts equally) | What to look for |
 |---|---|
@@ -267,7 +267,7 @@ One classmate's score for your project is the average of the two criteria. For e
   - 不需要先登記題目，也不需要老師同意。繳交截止日之前填**一份** Google 表單，一次交齊：題目、兩三句說明、用到的 AI 技術（可複選）、公開的 GitHub 網址與影片連結。
   - 可以提早填，作品還沒完成也可以；截止前隨時都能修改答案，例如換題目。表單在截止時會自動關閉。
   - 一開始老師會寄一封信，裡面有期末專題的三個連結，請保留這封信：繳交表單、「全班作品一覽表」（唯讀，隨時可以看到每位同學的題目、說明、AI 技術、GitHub 與影片連結，第一列是老師的範例），以及互評表單。
-  - 互評表單在繳交截止時自動開放，開放前點進去只會顯示「不接受回應」，這是正常的；開放時會再寄一封信通知，連結相同。每件作品一頁，標示 P01、P02… 編號、同學姓名與題目。互評截止前可以修改答案。
+  - 繳交截止時，互評表單會寄給你，依互評表單替每件作品評分（包含自己的）。
   - 繳交表單與互評表單都會在截止時自動關閉，遲交一律不收。
 - **README 就是報告**：
   - 必須用英文寫，中文版 README.zh-TW.md 可選、歡迎。
