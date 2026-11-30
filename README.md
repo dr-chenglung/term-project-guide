@@ -17,8 +17,6 @@ In the audio notebooks the computer learned to **listen** (speech recognition, A
   2. a **read-only list of all projects**: every classmate's title, description, AI techniques, GitHub link and video link. You can open it at any time; it is updated a moment after each hand-in or edit. Its first row is an **example** from the teacher;
   3. the **review form**, which you use after the hand-in deadline (part 6).
 
-There is **no sample code** for the final project. You do not need it: the lecture notebooks of this course already show every step you need, and part 3 tells you which one to start from.
-
 ## 2. Choose your topic
 
 ![What can you build?](images/fig1_project_ideas_en.png)
@@ -262,7 +260,7 @@ One classmate's score for your project is the average of the two criteria. For e
 - **題目兩類，都是應用**：
   - A. 語音應用（建議）：用課程語音單元學到的「聽」與「說」，做一個真正有人想用的 App。
   - B. 其他 AI 應用：語言模型、圖片生成與編修，或強化學習。
-- **一定要自己寫程式**：在商業網站上做出來的圖片、音樂或影片不算專題。不提供範例程式，從課程講義複製需要的部分即可。
+- **一定要自己寫程式**：在商業網站上做出來的圖片、音樂或影片不算專題。
 - **時程**：
   - 不需要先登記題目，也不需要老師同意。繳交截止日之前填**一份** Google 表單，一次交齊：題目、兩三句說明、用到的 AI 技術（可複選）、公開的 GitHub 網址與影片連結。
   - 可以提早填，作品還沒完成也可以；截止前隨時都能修改答案，例如換題目。表單在截止時會自動關閉。
